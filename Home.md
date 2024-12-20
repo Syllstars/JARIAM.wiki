@@ -4,11 +4,11 @@ Ce wiki contient toutes les informations nécessaires pour comprendre, installer
 
 ## Contenu
 
-- [Présentation du projet](#présentation)
-- [Installation](#installation)
-- [Architecture](#architecture)
-- [Contribuer](#contribuer)
-- [FAQ](#faq)
-- [Sécurité](#sécurité)
+- [Présentation du projet](Présentation)
+- [Installation](Installation)
+- [Architecture](Architecture)
+- [Contribuer](Contribuer)
+- [FAQ](FAQ)
+- [Sécurité](Sécurité)
 
 Merci pour votre intérêt dans notre projet.
