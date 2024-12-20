@@ -4,7 +4,7 @@ Ce wiki contient toutes les informations nécessaires pour comprendre, installer
 
 ## Contenu
 
-- [Présentation du projet](#présentation-du-projet)
+- [Présentation du projet](#présentation)
 - [Installation](#installation)
 - [Architecture](#architecture)
 - [Contribuer](#contribuer)
