@@ -7,9 +7,9 @@ Ce projet est une application web construit avec les technologies suivante:
 
 ## Objectifs
 Le projet vise à :
-1. Objectif principale 1
-2. Objectif principale 2
-3. Objectif principale 3
+1.
+2. 
+3.
 
 ## Fonctionnalité principales
 -
